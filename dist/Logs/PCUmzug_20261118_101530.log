@@ -1,0 +1,124 @@
+10:15:31  ━━━ Systemanalyse ━━━
+10:15:31  Ermittle Datenträger …
+10:15:49  Systemplatte: Datenträger 1 (WDC PC SN520 SDAPNUW-256G-1002), 2 Datenträger insgesamt.
+10:15:49  Prüfe Windows-11-Voraussetzungen …
+10:15:54  ■ Systemanalyse beendet.
+10:21:50  ━━━ Installierte Programme speichern ━━━
+10:21:50  Lese installierte Programme aus der Registry …
+10:21:50  154 Programme in der Registry gefunden.
+10:21:50  Ermittle winget-Paket-IDs (kann etwas dauern) …
+10:21:53  69 winget-Pakete erkannt.
+10:21:53  ✔ 188 Programme gespeichert: C:\Users\devil\Documents\Programme_DESKTOP-PU5J4TG_2026-11-18.json
+10:21:53  ■ Installierte Programme speichern beendet.
+10:24:39  ━━━ winget-Suche: Windows-PC-Integritätsprüfung ━━━
+10:24:41     Es wurde kein Paket gefunden, das den Eingabekriterien entspricht.
+10:24:41  → Passende ID per Doppelklick auf den Eintrag eintragen.
+10:24:41  ■ winget-Suche: Windows-PC-Integritätsprüfung beendet.
+10:24:45  ━━━ winget-Suche: Windows-PC-Integritätsprüfung ━━━
+10:24:46     Es wurde kein Paket gefunden, das den Eingabekriterien entspricht.
+10:24:46  → Passende ID per Doppelklick auf den Eintrag eintragen.
+10:24:46  ■ winget-Suche: Windows-PC-Integritätsprüfung beendet.
+10:24:56  ━━━ Datenträger ermitteln ━━━
+10:24:56  Ermittle Datenträger …
+10:25:20  Systemplatte: Datenträger 1 (WDC PC SN520 SDAPNUW-256G-1002), 2 Datenträger insgesamt.
+10:25:20  ■ Datenträger ermitteln beendet.
+10:25:28  Prüfung Datenträger 0: passt
+10:26:17  ━━━ MBR2GPT prüfen ━━━
+10:26:17     MBR2GPT: Attempting to validate disk 1
+10:26:17     MBR2GPT: Retrieving layout of disk
+10:26:17     MBR2GPT: Validating layout, disk sector size is: 512 bytes
+10:26:17     Disk layout validation failed for disk 1
+10:26:17  ✘ FEHLER: MBR2GPT meldet Fehler (Code 7). Häufige Ursachen: mehr als 3 Partitionen, kein freier Platz für EFI-Partition, Datenträger ist bereits GPT.
+10:26:27  ━━━ MBR2GPT prüfen ━━━
+10:26:27     Disk layout validation failed for disk 1
+10:26:27     MBR2GPT: Attempting to validate disk 1
+10:26:27     MBR2GPT: Retrieving layout of disk
+10:26:27     MBR2GPT: Validating layout, disk sector size is: 512 bytes
+10:26:27  ✘ FEHLER: MBR2GPT meldet Fehler (Code 7). Häufige Ursachen: mehr als 3 Partitionen, kein freier Platz für EFI-Partition, Datenträger ist bereits GPT.
+10:26:29  ━━━ Windows-11-Check ━━━
+10:26:29  Prüfe Windows-11-Voraussetzungen …
+10:26:34  ■ Windows-11-Check beendet.
+10:27:31  ━━━ Umzugspaket erstellen ━━━
+10:27:31  Umzugspaket: D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027
+10:27:31  Lese installierte Programme aus der Registry …
+10:27:31  160 Programme in der Registry gefunden.
+10:27:31  Ermittle winget-Paket-IDs (kann etwas dauern) …
+10:27:34  70 winget-Pakete erkannt.
+10:27:34  ✔ Programmliste (195)
+10:27:34  Exportiere alle Drittanbieter-Treiber nach D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\Treiber …
+10:30:08  ✔ Treiber exportiert.
+10:30:09     Das Schnittstellenprofil "BVS-GAST" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-BVS-GAST.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "FRITZ!Box 5530 BA_5GEXT" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-FRITZ!Box 5530 BA_5GEXT.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "FRITZ!Box 6660 Cable JL_2GEXT" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-FRITZ!Box 6660 Cable JL_2GEXT.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "FRITZ!Box 6660 Cable JL_5GEXT" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-FRITZ!Box 6660 Cable JL_5GEXT.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "FRITZ!Box 6660 Cable JL_5GEXTpc" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-FRITZ!Box 6660 Cable JL_5GEXTpc.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "FRITZ!Box 6660 Cable JL" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-FRITZ!Box 6660 Cable JL.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "Z Fold6 von Nico" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-Z Fold6 von Nico.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "Galaxy S23 Ultra FD52" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-Galaxy S23 Ultra FD52.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "Nico's Galaxy S22 Ultra" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-Nico's Galaxy S22 Ultra.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "Barbapapa_WZ" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-Barbapapa_WZ.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "NETGEAR_EXT" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-NETGEAR_EXT.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "NETGEAR_5GEXT" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-NETGEAR_5GEXT.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "REDMAGIC 7S Pro" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-REDMAGIC 7S Pro.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "Smoker Lounge.b," wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-Smoker Lounge.b,.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "barbapapa" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-barbapapa.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "WLAN_5GEXT" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-WLAN_5GEXT.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "WLAN_2GEXT" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-WLAN_2GEXT.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "WLAN" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-WLAN.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "TV" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-TV.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "Server_5GEXT 2" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-Server_5GEXT 2.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "Server_5GEXT" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-Server_5GEXT.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "Server_2GEXT" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-Server_2GEXT.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "Server 5GHz" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-Server 5GHz.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "RSNWEB-8272-5G" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-RSNWEB-8272-5G.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "NETGEAR_EXT 2" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-NETGEAR_EXT 2.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "My ASUS_8590" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-My ASUS_8590.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "Guest" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-Guest.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "GNX4CE191_5GEXT" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-GNX4CE191_5GEXT.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "GNX4CE191_2GEXT" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-GNX4CE191_2GEXT.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "GNX2B4CA3_2GEXT" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-GNX2B4CA3_2GEXT.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "BolliSoft5GHz" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-BolliSoft5GHz.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "BolliSoft" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-BolliSoft.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "Barbapapa_5G" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-Barbapapa_5G.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "ASUS ROG3" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-ASUS ROG3.xml" gespeichert.
+10:30:09     Das Schnittstellenprofil "ASUS ROG" wurde erfolgreich in
+10:30:09     Datei "D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN\WLAN-ASUS ROG.xml" gespeichert.
+10:30:09  ✔ WLAN-Profile exportiert (enthält Passwörter im Klartext!): D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\WLAN
+10:30:10  ✔ Gespeichert: D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027\BitLocker-Schluessel.txt
+10:30:17  ✔ Umzugspaket fertig: D:\Test\PC-Umzug_DESKTOP-PU5J4TG_2026-11-18_1027
+10:30:17    Achtung: enthält WLAN-Passwörter und BitLocker-Schlüssel – sicher aufbewahren!
+10:30:17  ■ Umzugspaket erstellen beendet.
