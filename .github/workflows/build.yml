@@ -1,0 +1,28 @@
+name: Windows EXE bauen
+
+on:
+  push:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Vorhandene EXE entfernen
+        shell: pwsh
+        run: |
+          if (Test-Path dist/BolliSoft-PCUmzugsHelfer.exe) {
+            Remove-Item dist/BolliSoft-PCUmzugsHelfer.exe -ErrorAction Stop
+          }
+      - name: EXE bauen
+        shell: cmd
+        run: build.bat
+      - name: EXE als Artefakt hochladen
+        uses: actions/upload-artifact@v4
+        with:
+          name: BolliSoft-PCUmzugsHelfer
+          path: dist/BolliSoft-PCUmzugsHelfer.exe
+          if-no-files-found: error

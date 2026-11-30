@@ -6,6 +6,8 @@ Windows-Tool (C#/WinForms, .NET Framework 4.x, startet als Administrator), das b
 
 **Bauen:** `build.bat` ausführen → `dist\BolliSoft-PCUmzugsHelfer.exe`. Dafür wird der C#-Compiler verwendet, der in Windows schon enthalten ist; ein SDK ist nicht nötig.
 
+Bei jedem Push baut GitHub Actions die EXE automatisch. Sie steht im jeweiligen Workflow-Lauf unter **Artifacts** zum Download bereit.
+
 ## Funktionen
 
 Der Benutzer muss keine Befehle von Hand eingeben. Alles läuft über Buttons.
